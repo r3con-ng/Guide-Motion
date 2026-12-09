@@ -33,3 +33,7 @@ The station directory and layout are fictional sample content; they are not a re
 ## Deploy to GitHub Pages
 
 The repository includes a GitHub Actions workflow that publishes the static site when changes are pushed to `main`. In the repository settings, open **Pages** and set the build and deployment source to **GitHub Actions**. After the first successful workflow run, the site is available at <https://r3con-ng.github.io/Guide-Motion/>.
+
+## AI-assisted development
+
+AI tools support parts of the research, planning, implementation, debugging, integration, and documentation workflow. The project owner directs the work, evaluates suggestions, chooses changes, and remains responsible for review and validation. AI output is not assumed correct. See [AI_WORKFLOW.md](AI_WORKFLOW.md); project scope and limitations above remain authoritative.
